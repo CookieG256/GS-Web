@@ -62,6 +62,7 @@ button { font: inherit; }
 .hero h1 span { color: var(--amber); }
 .hero-subtitle { max-width: 600px; margin: 24px 0 0; color: #dedede; font-size: clamp(1.05rem, 2vw, 1.32rem); }
 .hero-meta { display: flex; flex-wrap: wrap; gap: 12px 22px; margin: 26px 0 32px; color: #d2d2d2; font-size: .88rem; font-weight: 800; }
+.hero-content > .eyebrow, .hero h1, .hero-subtitle, .hero-meta b { -webkit-text-stroke: .4px rgba(0,0,0,.9); }
 .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
 .hero-meta i { color: var(--amber); }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
