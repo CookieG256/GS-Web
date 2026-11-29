@@ -87,7 +87,9 @@ button { font: inherit; }
 .value span { color: #9c9c9c; font-size: .78rem; }
 
 .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.service-card { min-height: 280px; position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: #171717; padding: 28px; transition: .25s ease; }
+.service-card { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background-size: cover; background-position: center; padding: 36px 28px 28px; transition: .25s ease; display: flex; flex-direction: column; justify-content: flex-end; min-height: 380px; }
+.service-card::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,10,.2) 0%, rgba(10,10,10,.7) 50%, rgba(10,10,10,.94) 100%); z-index: 1; }
+.service-card > * { position: relative; z-index: 2; }
 .service-card:hover { transform: translateY(-5px); border-color: rgba(245,166,35,.42); background: #1b1b1b; }
 .service-card img { width: 58px; height: 58px; object-fit: contain; margin-bottom: 30px; }
 .service-card h3 { margin: 0 0 10px; font-size: 1.12rem; line-height: 1.25; }
